@@ -54,11 +54,6 @@ $ rule_of_thumb
 ### Stats & Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abatirahman&show_icons=true&hide_border=true&bg_color=00000000&title_color=10B981&icon_color=3B82F6&text_color=E5E7EB" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abatirahman&layout=compact&hide_border=true&bg_color=00000000&title_color=10B981&text_color=E5E7EB" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=abatirahman&theme=transparent&hide_border=true&ring=3B82F6&fire=10B981&currStreakNum=10B981&sideNums=E5E7EB&currStreakLabel=9CA3AF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak" />
 </p>
 
