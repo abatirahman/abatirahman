@@ -1,4 +1,6 @@
-<img src="img/github-header-banner.png" alt="header-github" width="100%" />
+<p align="center">
+  <img src="img/banner.gif" alt="header-github" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ikhwanul+Fahmy+%F0%9F%91%8B;Information+Systems+Security+;Politeknik+Negeri+Bengkalis" alt="Typing SVG" />
@@ -47,6 +49,16 @@ $ rule_of_thumb
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,rust,tauri,tailwind,vite,py,php,laravel,mysql,linux,nginx,git,github,vscode&perline=8" alt="Tech Stack Icons" />
+</p>
+
+<br/>
+
+### Now Playing
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxdtqxg3efgwxc4xlnsrniqhke&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxdtqxg3efgwxc4xlnsrniqhke&cover_image=true&theme=default&show_offline=false&background_color=161b22&bar_color=10b981&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+  </a>
 </p>
 
 <br/>
