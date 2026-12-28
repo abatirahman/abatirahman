@@ -1,7 +1,7 @@
 <img src="img/github-header-banner.png" alt="header-github" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ikhwanul+Fahmy+%F0%9F%91%8B;Information+Systems+Security+(D4);Building+privacy-first+security+tools;TypeScript+%C2%B7+Next.js+%C2%B7+Rust+%C2%B7+Tauri" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Ikhwanul+Fahmy+%F0%9F%91%8B;Information+Systems+Security+;Politeknik+Negeri+Bengkalis" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -36,10 +36,10 @@ $ rule_of_thumb
 
 | Project | What it does | Stack | Status | Links |
 | :--- | :--- | :--- | :---: | :--- |
-| **LogPeek** | Browser-local Nginx/Apache access log analyzer (`connect-src 'none'`, MITRE ATT&CK detections). | `TS` `React` `Vite` `Worker` | Live | [Demo](https://logpeek.vercel.app) · [Code](https://github.com/abatirahman/LogPeek) |
-| **ShieldPeek** | Live HTTP header, TLS & DNS auditor (anti-SSRF transport, nonce CSP, `A+ 100/100`). | `Next.js 16` `TS` `Redis` | Live | [Demo](https://shieldpeek.vercel.app) · [Code](https://github.com/abatirahman/ShieldPeek) |
-| **FileNest** | Local file organizer, crash-safe batch renamer & AES-256-GCM + Argon2id vault. | `Rust` `Tauri v2` `React` | `v1.0.0` | [Release](https://github.com/abatirahman/FileNest/releases) · [Code](https://github.com/abatirahman/FileNest) |
-| **Sanim** | Lightweight floating desktop assistant. | `Rust` `Tauri v2` `TS` | `v0.1.0` | [Code](https://github.com/abatirahman/sanim) |
+| **LogPeek** | Analyzes server logs right in your browser to spot attacks. nothing leaves your device. | `TS` `React` `Vite` `Worker` | Live | [Demo](https://logpeek.vercel.app) · [Code](https://github.com/abatirahman/LogPeek) |
+| **ShieldPeek** | Checks any website's security headers, SSL/TLS, and DNS setup in real time. | `Next.js 16` `TS` `Redis` | Live | [Demo](https://shieldpeek.vercel.app) · [Code](https://github.com/abatirahman/ShieldPeek) |
+| **FileNest** | Desktop app to organize files, bulk rename safely, and lock private files in an encrypted vault. | `Rust` `Tauri v2` `React` | `v1.0.0` | [Release](https://github.com/abatirahman/FileNest/releases) · [Code](https://github.com/abatirahman/FileNest) |
+| **Sanim** | Lightweight floating desktop assistant for quick daily tasks. | `Rust` `Tauri v2` `TS` | `v0.1.0` | [Code](https://github.com/abatirahman/sanim) |
 
 <br/>
 
