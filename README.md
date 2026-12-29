@@ -57,7 +57,7 @@ $ rule_of_thumb
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxdtqxg3efgwxc4xlnsrniqhke&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxdtqxg3efgwxc4xlnsrniqhke&cover_image=true&theme=default&show_offline=false&background_color=161b22&bar_color=10b981&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vxdtqxg3efgwxc4xlnsrniqhke&cover_image=true&theme=compact&show_offline=false&background_color=161b22&bar_color=10b981&interchange=false&profanity=false&hide_remaster=false" alt="Spotify Now Playing" />
   </a>
 </p>
 
